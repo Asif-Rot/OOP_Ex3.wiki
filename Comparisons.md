@@ -1,7 +1,4 @@
-Welcome to the OOP_Ex3 wiki!
-
-
-# Here we will show the comparisons we performed between this project, our last project and NetworkX package
+## Here we will show the comparisons we performed between this project, our last project and NetworkX package
 
 First, we performed comparisons over connected_componenet algorithm and connected_componenets algorithm:
 
