@@ -1,6 +1,14 @@
 ## Here we will show the comparisons we performed between this project, our last project and NetworkX package
 
-First, we performed comparisons over connected_componenet algorithm:
+_The comparisons below were tested on:_
+
+* Processor: Intel® Core™ i5-8265U Quad Core Processor, 6M Cache, 1.6 GHz up to 3.9 GHz
+
+* RAM Memory: 8GB
+
+* OS: Windows 10 Pro
+
+### First, we performed comparisons over connected_componenet algorithm:
 
 | connected component   | python | java |
 |-----------------------|--------|------|
@@ -13,7 +21,7 @@ First, we performed comparisons over connected_componenet algorithm:
 
 ![](https://i.ibb.co/BzH1X1P/connected-component.png)
 
-Second, we performed comparisons over connected_componenets algorithm:
+### Second, we performed comparisons over connected_componenets algorithm:
 
 | connected components  | python | java | networkX |
 |-----------------------|--------|------|----------|
@@ -26,7 +34,7 @@ Second, we performed comparisons over connected_componenets algorithm:
 
 ![](https://i.ibb.co/4tgX9Hb/connected-components.png)
 
-After that, we performed comparisons over shortest_path algorithm:
+### At last, we performed comparisons over shortest_path algorithm:
 
 | shortest path         | python | java   | networkX |
 |-----------------------|--------|--------|----------|
